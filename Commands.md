@@ -24,7 +24,7 @@ Blossom's commands are centered around its config. If you wish to purely edit th
 
   * Queries the tick rate of bee attempts to grow leaves to flowering leaves.
 
-* `/raised query count`
+* `/blossom query count`
 
   * Queries the min-max count range of apples dropped upon shearing.
 
