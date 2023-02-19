@@ -18,7 +18,7 @@ Blossom's commands are centered around its config. If you wish to purely edit th
 
 * `/blossom query exposed`
 
-  * Queries if leaves must be exposed non-solid block for bees to attempt to grow.
+  * Queries if leaves must be exposed to a non-solid block for bees to attempt to grow.
 
 * `/blossom query rate`
 
