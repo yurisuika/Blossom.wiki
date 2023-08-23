@@ -1,6 +1,6 @@
 ### Commands
 
-These are Dyed's commands and what they control.
+These are Blossom's commands and what they control.
 
 #### Config
 
