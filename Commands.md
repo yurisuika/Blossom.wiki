@@ -1,4 +1,8 @@
-**Config**
+### Commands
+
+These are Dyed's commands and what they control.
+
+#### Config
 
 * `/blossom config reload`
 
@@ -8,9 +12,7 @@
 
   * Resets the config to its default values.
 
-***
-
-**Query**
+#### Query
 
 * `/blossom query exposed`
 
@@ -24,9 +26,7 @@
 
   * Queries the min-max count range of apples dropped upon shearing.
 
-***
-
-**Set**
+#### Set
 
 * `/blossom query exposed <value>`
 
