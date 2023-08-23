@@ -1,8 +1,8 @@
+### Tags
+
 Blossom features several tags, some of which are there for the sake of using tags, but others actually provide functionality!
 
-***
-
-**/blossom/blocks/blossoms.json**
+#### /blossom/blocks/blossoms.json
 
 Blocks which are blossoms. This is used for bees to find flowers, as we do not want these blocks to be seen as flowers in other regards.
 
@@ -14,7 +14,7 @@ Blocks which are blossoms. This is used for bees to find flowers, as we do not w
 }
 ```
 
-**/blossom/tags/worldgen/biome/allows_blossoms.json**
+#### /blossom/tags/worldgen/biome/allows_blossoms.json
 
 Biomes in which bees may grow leaves into flowering leaves. Be aware that in older versions of Minecraft there were no dimension tags, so every modded biome would have to be added to this list!
 
@@ -29,7 +29,7 @@ Biomes in which bees may grow leaves into flowering leaves. Be aware that in old
 }
 ```
 
-**/minecraft/tags/blocks/bee_growables.json**
+#### /minecraft/tags/blocks/bee_growables.json
 
 Adds oak leaves and flowering oak leaves to the blocks which bees can grow. This is required to have bees turn oak leaves into the flowering ones.
 
@@ -44,7 +44,7 @@ Adds oak leaves and flowering oak leaves to the blocks which bees can grow. This
 }
 ```
 
-**/minecraft/tags/blocks/leaves.json**
+#### /minecraft/tags/blocks/leaves.json
 
 Adds flowering oak leaves to the list of leaves blocks.
 
@@ -57,7 +57,7 @@ Adds flowering oak leaves to the list of leaves blocks.
 }
 ```
 
-**/minecraft/tags/items/leaves.json**
+#### /minecraft/tags/items/leaves.json
 
 Adds flowering oak leaves to the list of leaves items.
 
